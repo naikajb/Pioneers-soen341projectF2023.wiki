@@ -11,8 +11,10 @@
 
 |Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk | Assignee|
 |------------|----------------------|--------------|----------|-------------|----------|------|---------|
-|     1.1    | Implementation of Listing grid|         | Oct 27th|          |        |    | Manreet |
-|     1.2 | Implementation of navbar & footer| |Oct 27th| Navigation bar at the top of all pages, Footer at bottom of the page with same sections as navbar | | |Aman & Naika|
+|1.1 | Implementation of Listing grid|         | Oct 27th|          |        |    | Manreet |
+|1.2| Implementation of navbar & footer||Oct 27th| Navigation bar at the top of all pages, 
+Footer at bottom of the page with same sections as navbar|||Aman & Naika|
+|
 * Mohamed Bedair: Implementation of listing details view
 * Seif Bedair: Implementation of listing details view
 * Jacob De Luca: Implementation of search bar and image carousel for listing details page
