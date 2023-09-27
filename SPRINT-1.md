@@ -15,7 +15,7 @@
 |1.2| Implementation of Listing details view| |Oct 27th|Page where the information of the listing is found|||Mohamed & Seif|
 |1.3| Implementation of navbar & footer||Oct 27th| Navigation bar at the top of all pages,Footer at bottom of the page with same sections as navbar|||Aman & Naika|
 |1.4| Implementation of sign-up pop-up in navigation bar||Oct 27th|Icon on right of navbar can be clicked for pop-up to appear, User fills info and clicks on button to create account|||Aman & Naika|
-|5.2|
+|5.2|Implementation of Appointment form| | Oct 27th| On listing details view, 'book appointment' button is present. When click, a pop-ip shows up where the homebuyer/renter can input their information and select an visit date|||Mohamed & Seif|
 * Mohamed Bedair: Implementation of listing details view
 * Seif Bedair: Implementation of listing details view
 * Jacob De Luca: Implementation of search bar and image carousel for listing details page
