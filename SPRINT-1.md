@@ -7,7 +7,11 @@
 # Task Breakdown
 
 
-# Next Sprint
+# Next Sprint Planification
+
+|Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk | Assignee|
+|------------|----------------------|--------------|----------|-------------|----------|------|---------|
+|     1.1    | Implementation of Listing grid|         | Oct 27th|          |.         |.     |.        |
 * Mohamed Bedair: Implementation of listing details view
 * Seif Bedair: Implementation of listing details view
 * Jacob De Luca: Implementation of search bar and image carousel for listing details page
