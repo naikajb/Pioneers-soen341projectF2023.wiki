@@ -5,6 +5,12 @@
 * As a user, I want to be able to login to my account by entering my email and password. 
 
 # Task Breakdown
+* Mohamed Bedair: contributed to README file, committed user stories and committed task for sprint 2. 
+* Seif Bedair: committed user stories and committed task for sprint 2
+* Jacob De Luca: committed user stories and committed task for sprint 2. 
+* Naika Jean-Baptiste: Creation of repository and README, meeting minutes for three meetings held and committing tasks assigned for sprint 2.
+* Manreet Lotay: Sketches for website layout, committed user stories and committed task for sprint 2
+* Aman Singh: committed user stories and committed task for sprint 2
 
 
 # Next Sprint Planification
