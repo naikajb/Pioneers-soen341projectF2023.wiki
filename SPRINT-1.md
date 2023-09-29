@@ -1,8 +1,9 @@
 # User Stories
 * As a user, I want to be able to view listings and their details. 
+* As a broker, I must be able to create, read, update and delete property listings. 
+* As a system administrator, I must be able to perform CRUD operations on brokers. 
 * As a user, I want to be able to search for properties that match my search criteria(price range, location, number of bedrooms and amenities).
-* As a user, I want to be able to register an account by entering my full name, email and password. 
-* As a user, I want to be able to login to my account by entering my email and password. 
+* As a homebuyer/renter, I must be able to favourite listings and view them in a separate page. 
 
 # Task Breakdown
 * Mohamed Bedair: contributed to README file, committed user stories and committed task for sprint 2. 1 hour
