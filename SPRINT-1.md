@@ -20,7 +20,7 @@
 |------------|----------------------|--------------|----------|-------------|----------|------|---------|
 |1.1 | Implementation of Listing grid|   1      | Oct 27th|from landing page, when the user scrolls down they are met with a grid view of listings| high |  low  | Manreet |
 |1.2| Implementation of Listing details view| 2|Oct 27th|Page where the information of the listing is found|high|low|Mohamed & Seif|
-|1.3| Implementation of navbar & footer|2|Oct 27th| Navigation bar at the top of all pages,Footer at bottom of the page with same sections as navbar||low|Aman & Naika|
+|1.3| Implementation of navbar & footer|2|Oct 27th| Navigation bar at the top of all pages,Footer at bottom of the page with same sections as navbar|high|low|Aman & Naika|
 |1.5| Implementation of image slideshow for listing details view|1|Oct 27th| When the user clicks on the listing title from the grid view, the listing detail view opens and a image carousel is included at the top|high|low|Jacob|
 |5.2|Implementation of Appointment form|2 | Oct 27th| On listing details view, 'book appointment' button is present. When click, a pop-ip shows up where the homebuyer/renter can input their information and select an visit date|high|low|Mohamed & Seif|
 |6.1| As a homebuyer/renter, I must be able to favourite listings that interest me|1|Oct 27th| Icon at bottom of each panel of the grid view has a clickable icon so that the user can add it to their favourites|high|low|Manreet|
