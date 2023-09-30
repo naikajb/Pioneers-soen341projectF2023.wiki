@@ -22,6 +22,7 @@
 |1.2| Implementation of Listing details view| |Oct 27th|Page where the information of the listing is found||low|Mohamed & Seif|
 |1.3| Implementation of navbar & footer||Oct 27th| Navigation bar at the top of all pages,Footer at bottom of the page with same sections as navbar||low|Aman & Naika|
 |1.4| Implementation of sign-up pop-up in navigation bar||Oct 27th|Icon on right of navbar can be clicked for pop-up to appear, User fills info and clicks on button to create account||low|Aman & Naika|
+|1.5| Implementation of image slideshow for listing details view||Oct 27th| When the user clicks on the listing title from the grid view, the listing detail view opens and a image carousel is included at the top||low|Jacob|
 |5.2|Implementation of Appointment form| | Oct 27th| On listing details view, 'book appointment' button is present. When click, a pop-ip shows up where the homebuyer/renter can input their information and select an visit date||low|Mohamed & Seif|
 |6.1| As a homebuyer/renter, I must be able to favourite listings that interest me||Oct 27th| Icon at bottom of each panel of the grid view has a clickable icon so that the user can add it to their favourites||low|Manreet|
 |7.1|Implementation of edit property view||Oct 27th| Brokers have the option to edit or remove the listings they have put up||low|
