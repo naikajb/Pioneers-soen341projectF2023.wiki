@@ -30,4 +30,5 @@
 
 
 *The risk for these tasks is low for this sprint because these tasks are mainly related to setting up the website rather than making an integrated project
+
 Note: All tasks are high priority at the moment since they are all essential to having the base of the website.
