@@ -14,7 +14,7 @@
 * Aman Singh: committed user stories and committed task for sprint 2
 
 
-# Next Sprint Planification
+# Next Sprint Planning
 
 |Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
 |------------|----------------------|--------------|----------|-------------|----------|------|---------|
