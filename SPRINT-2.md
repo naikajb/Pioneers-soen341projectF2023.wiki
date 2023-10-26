@@ -1,4 +1,18 @@
 # User Stories 
+* As a renter/homebuyer I want to be able to search for a broker. 
+* As a homebuyer I want to be able to submit offers to buy properties I am interested in. 
+* As a renter I want to be able to submit offers to rent properties that I am interested in. 
+* As a broker, I must be able to manage (view, accept, reject) the offers that my properties receive. 
+
 # Task Breakdown 
+* Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view
+* Seif Bedair: 
+* Jacob De Luca: 
+* Naika Jean-Baptiste: Implementation of NavBar Component and Edit Property views, Meeting minutes files, Sprint2 Wiki
+* Manreet Lotay: Integration of the components for Sprint 2, Implementation of the Listing Grid page, the 'favorite' function and the 'favorited' view. 
+* Aman Singh: 
+
 # Next Sprint Planning  
+Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
+|------------|----------------------|--------------|----------|-------------|----------|------|---------|
 
