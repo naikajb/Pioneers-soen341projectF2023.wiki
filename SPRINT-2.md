@@ -5,6 +5,8 @@
 * As a broker, I must be able to manage (view, accept, reject) the offers that my properties receive. 
 
 # Task Breakdown 
+
+See Worklog: https://liveconcordia-my.sharepoint.com/:x:/g/personal/na_jeanb_live_concordia_ca/EY53GiaD99REtakgym5X1jEBucmkK_c9o-D4NlWOfWV3JQ?e=MZpZcv 
 * Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view
 * Seif Bedair: Database Setup and connection between backend and frontend
 * Jacob De Luca: 
