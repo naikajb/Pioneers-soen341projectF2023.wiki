@@ -6,11 +6,11 @@
 
 # Task Breakdown 
 * Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view
-* Seif Bedair: 
+* Seif Bedair: Database Setup and connection between backend and frontend
 * Jacob De Luca: 
 * Naika Jean-Baptiste: Implementation of NavBar Component and Edit Property views, Meeting minutes files, Sprint2 Wiki
 * Manreet Lotay: Integration of the components for Sprint 2, Implementation of the Listing Grid page, the 'favorite' function and the 'favorited' view. 
-* Aman Singh: 
+* Aman Singh: Implementation of the footer and edit brokers view
 
 # Next Sprint Planning  
 Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
