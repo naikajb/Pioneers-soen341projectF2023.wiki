@@ -18,8 +18,8 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |9|Submit an offer|||from the listing details view, I must be able to click on a button to submit an offer|||Mohamed and Seif|
 |9.1| Add the 'submit offer' button||||||Mohamed|
 |9.2| Create the popup for buying offers||||||Seif|
-|10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet|
+|10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet & Aman|
 |10.1| Create 'Manage Offers' Buttons||||||Naika|
 |10.2| Implement list of offers|||Display of the current active offers||||Manreet|
-
+|10.3| Implement the popup to manage offers|||When user has click the button, popup appears to view the offer info|||Aman|
 
