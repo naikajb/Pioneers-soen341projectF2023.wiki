@@ -20,6 +20,6 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |9.2| Create the popup for buying offers||||||Seif|
 |10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet|
 |10.1| Create 'Manage Offers' Buttons||||||Naika|
-|10.2| Implement list of offers|||Display of the current active offers|||Manreet|
+|10.2| Implement list of offers|||Display of the current active offers||||Manreet|
 
 
