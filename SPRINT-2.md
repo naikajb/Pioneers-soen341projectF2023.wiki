@@ -6,13 +6,14 @@
 
 # Task Breakdown 
 
-See Worklog: https://liveconcordia-my.sharepoint.com/:x:/g/personal/na_jeanb_live_concordia_ca/EY53GiaD99REtakgym5X1jEBucmkK_c9o-D4NlWOfWV3JQ?e=MZpZcv 
 * Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view
 * Seif Bedair: Database Setup and connection between backend and frontend
 * Jacob De Luca: 
 * Naika Jean-Baptiste: Implementation of NavBar Component and Edit Property views, Meeting minutes files, Sprint2 Wiki
 * Manreet Lotay: Integration of the components for Sprint 2, Implementation of the Listing Grid page, the 'favorite' function and the 'favorited' view. 
 * Aman Singh: Implementation of the footer and edit brokers view
+
+See also [Worklog](https://liveconcordia-my.sharepoint.com/:x:/g/personal/na_jeanb_live_concordia_ca/EY53GiaD99REtakgym5X1jEBucmkK_c9o-D4NlWOfWV3JQ?e=MZpZcv)
 
 # Next Sprint Planning  
 Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
