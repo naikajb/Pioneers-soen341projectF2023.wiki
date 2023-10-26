@@ -15,5 +15,8 @@
 # Next Sprint Planning  
 Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
 |------------|----------------------|--------------|----------|-------------|----------|------|---------|
-|#25|Submit an offer|||from the listing details view, I must be able to click on a button to submit an offer|||Mohamed and Seif|
+|9|Submit an offer|||from the listing details view, I must be able to click on a button to submit an offer|||Mohamed and Seif|
+|9.1| Add the 'submit offer' button|||||Mohamed|
+|9.2| Create the popup for buying offers||||||Seif|
+|10|
 
