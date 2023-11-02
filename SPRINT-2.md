@@ -28,4 +28,7 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |4.1| Create log in and sign up page|||When user has clicks sign up or login, the login page appears |||Manreet|
 |4.2| Integrate with backend|||When user has click the login/sign up, their info is saved/ authenticated|||Manreet|
 |4.3| Integrate with frontend|||When user has logs in. they are taken to the appropriate home page|||Manreet|
+|11.1| Add brokers list|||When user presses broker button, they'll be able to switch to list of brokers|||Naika|
+|11.2| Add search bar for broker list|||When user searches in broker view the search bar filters by broker name|||Naika|
+
 
