@@ -23,7 +23,7 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |9.2| Create the popup for buying offers||||||Seif|
 |10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet & Aman|
 |10.1| Create 'Manage Offers' Buttons||||||Naika|
-|10.2| Implement list of offers|||Display of the current active offers||||Manreet|
+|10.2| Implement list of offers|||Display of the current active offers||||Jacob|
 |10.3| Implement the popup to manage offers|||When user has click the button, popup appears to view the offer info|||Aman|
 |4.1| Create log in and sign up page|||When user has clicks sign up or login, the login page appears |||Manreet|
 |4.2| Integrate with backend|||When user has click the login/sign up, their info is saved/ authenticated|||Manreet|
