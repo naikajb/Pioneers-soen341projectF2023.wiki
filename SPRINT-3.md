@@ -21,8 +21,10 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |12.1| Calculator Frontend ||25/11|Edit the property listing html file to include the front end of a mortgage calculator |medium|medium|Mohamed|
 |12.2| Calculator database||25/11| connect the calculator to the database to fetch the unit price and use that as the base |medium|medium|seif|
 |12.3| Calculator backend ||25/11| create the rules for the calculator to perform the calculations properly |medium|medium|Mohamed + seif|
-|4.3| Integrate with frontend|||When user has logs in. they are taken to the appropriate home page|||Manreet|
-|11.1| Add brokers list|||When user presses broker button, they'll be able to switch to list of brokers|||Naika|
-|11.2| Add search bar for broker list|||When user searches in broker view the search bar filters by broker name|||Naika|
+|4.4|Track sessions||25/11|When a user logs in a new session is started and is maintained as long as they are on the website|high|high|Manreet|
+|13| House Map||25/11|When users press the map button, they will be able to see houses on an interactive map with pins|medium|medium|Naika + Aman|
+|13.1| API research ||25/11|research different api's that can be used for our website|medium|medium|Naika + Aman|
+|13.2| API integration Frontend ||25/11|Add the map API to our front end|medium|medium|Naika + Aman|
+|13.2| API integration backend ||25/11|Add houses at their locations as pins on the map integrated|medium|medium|Naika + Aman|
 
 
