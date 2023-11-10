@@ -25,6 +25,8 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |10.1| Create 'Manage Offers' Buttons||||||Naika|
 |10.2| Implement list of offers|||Display of the current active offers|||Jacob|
 |10.3| Implement the popup to manage offers|||When user has click the button, popup appears to view the offer info|||Aman|
+|8.2| Update the Brokers view and connect with database and backend|||When admin applies the CRUD, it will retrieve and update the database|||Aman|
+|2.2| Recreate Search Bar Front End and Filter with Backend |||When the user searches by address, it will filter the properties |||Aman|
 |4.1| Create log in and sign up page|||When user has clicks sign up or login, the login page appears |||Manreet|
 |4.2| Integrate with backend|||When user has click the login/sign up, their info is saved/ authenticated|||Manreet|
 |4.3| Integrate with frontend|||When user has logs in. they are taken to the appropriate home page|||Manreet|
