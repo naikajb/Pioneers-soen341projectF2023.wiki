@@ -21,10 +21,10 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |9|Submit an offer|4|11/10|from the listing details view, I must be able to click on a button to submit an offer|high|high|Mohamed and Seif|
 |9.1| Add the 'submit offer' button|2|11/10|Add a button to open the pop up|high|high|Mohamed + Seif|
 |9.2| Create the popup for buying offers|2|11/10|create the front end pop up and connect to the backend|high|high|Mohamed + Seif|
-|10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet & Aman|
-|10.1| Create 'Manage Offers' Buttons||||||Naika|
-|10.2| Implement list of offers|||Display of the current active offers|||Jacob|
-|10.3| Implement the popup to manage offers|||When user has click the button, popup appears to view the offer info|||Aman|
+|10|Offer Management|3|11/10|When user is logged in as a broker, they are able to manage the received offers on their properties|high|high|Naika & Manreet & Aman|
+|10.1| Create 'Manage Offers' page|1|11/10|when a broker logs in, they should be able to view all offers they got|high|high|Naika|
+|10.2| Implement list of offers|1|1|Display of the current active offers|high|high|Naika|
+|10.3| Implement the popup to manage offers|||When Broker has click the button, popup appears to view the offer info|||Aman|
 |8.2| Update the Brokers view and connect with database and backend|||When admin applies the CRUD, it will retrieve and update the database|||Aman|
 |2.2| Recreate Search Bar Front End and Filter with Backend |||When the user searches by address, it will filter the properties |||Aman|
 |4.1| Create log in and sign up page|||When user has clicks sign up or login, the login page appears |||Manreet|
