@@ -1,7 +1,6 @@
 # User Stories 
 * As a Homebuyer I want to be able to calculate the mortgage.
 * As a Homebuyer/renter I want to be able to view my saved properties.
-* As a Homebuyer,
 
 # Task Breakdown 
 
