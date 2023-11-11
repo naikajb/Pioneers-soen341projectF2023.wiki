@@ -18,9 +18,9 @@ See also [Worklog](https://liveconcordia-my.sharepoint.com/:x:/g/personal/na_jea
 # Next Sprint Planning  
 Issue number| User Story/Task Title| Story Points | Due date | Description | Priority | Risk* | Assignee|
 |------------|----------------------|--------------|----------|-------------|----------|------|---------|
-|9|Submit an offer|||from the listing details view, I must be able to click on a button to submit an offer|||Mohamed and Seif|
-|9.1| Add the 'submit offer' button||||||Mohamed|
-|9.2| Create the popup for buying offers||||||Seif|
+|9|Submit an offer|4||from the listing details view, I must be able to click on a button to submit an offer|high|high|Mohamed and Seif|
+|9.1| Add the 'submit offer' button|2|11/10|Add a button to open the pop up|high|high|Mohamed + Seif|
+|9.2| Create the popup for buying offers|2|11/10|create the front end pop up and connect to the backend|high|high|Mohamed + Seif|
 |10|Offer Management|||When user is logged in as a broker, they are able to manage the received offers on their properties|||Naika & Manreet & Aman|
 |10.1| Create 'Manage Offers' Buttons||||||Naika|
 |10.2| Implement list of offers|||Display of the current active offers|||Jacob|
