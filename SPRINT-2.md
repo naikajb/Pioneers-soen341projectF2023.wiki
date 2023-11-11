@@ -6,12 +6,12 @@
 
 # Task Breakdown 
 
-* Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view
-* Seif Bedair: Database Setup and connection between backend and frontend
+* Mohamed Bedair: Integration of the components for Sprint 2, Implementation of the Listing details view popups for offers and booking appointments, sprint 3 wiki and sprint 3 minutes.
+* Seif Bedair: Database Setup and connection between backend and frontend transition to online and final integration of project.
 * Jacob De Luca: 
-* Naika Jean-Baptiste: Implementation of NavBar Component and Edit Property views, Meeting minutes files, Sprint2 Wiki
-* Manreet Lotay: Integration of the components for Sprint 2, Implementation of the Listing Grid page, the 'favorite' function and the 'favorited' view. 
-* Aman Singh: Implementation of the footer and edit brokers view
+* Naika Jean-Baptiste: Finalization of NavBar Component and manage offers view.
+* Manreet Lotay: Integration of the components for Sprint 2, Database transition to online, login sign up page. 
+* Aman Singh: Implementation of search functionality for brokers and houses.
 
 See also [Worklog](https://liveconcordia-my.sharepoint.com/:x:/g/personal/na_jeanb_live_concordia_ca/EY53GiaD99REtakgym5X1jEBucmkK_c9o-D4NlWOfWV3JQ?e=MZpZcv)
 
