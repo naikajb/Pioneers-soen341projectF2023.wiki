@@ -7,7 +7,6 @@
 
 * Mohamed Bedair: 
 * Seif Bedair: 
-* Jacob De Luca: 
 * Naika Jean-Baptiste: 
 * Manreet Lotay: 
 * Aman Singh: 
