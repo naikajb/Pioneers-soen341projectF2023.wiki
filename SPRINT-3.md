@@ -24,6 +24,7 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |10.4| Connect to backend ||25/11| connect the popup results to the backend and change the appropriate schema |medium|medium|Mohamed + seif|
 |4.4|Track sessions||25/11|When a user logs in a new session is started and is maintained as long as they are on the website|high|high|Manreet|
 |8.2|Update BrokerList(admin)||25/11|when you can not delete broker with active listings + updated the backend and database for active listings|high|high|Aman|
+|7.2|Update Edit Properties||25/11|Update new Edit Properties page frontend, connect with backend and database + CRUD|medium|medium|Aman|
 |11.1|Search Brokers||25/11|Connet search brokers with database and updated the backend with active listings|medium|medium|Aman|
 |13| House Map||25/11|When users press the map button, they will be able to see houses on an interactive map with pins|medium|medium|Naika|
 |13.1| API research ||25/11|research different api's that can be used for our website|medium|medium|Naika|
