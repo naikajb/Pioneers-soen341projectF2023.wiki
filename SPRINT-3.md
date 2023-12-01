@@ -26,7 +26,7 @@ Issue number| User Story/Task Title| Story Points | Due date | Description | Pri
 |8.2|Update BrokerList(admin)|1|25/11|when you can not delete broker with active listings + updated the backend and database for active listings|high|high|Aman|
 |7.2|Update Edit Properties|1|25/11|Update new Edit Properties page frontend, connect with backend and database + CRUD|medium|medium|Aman|
 |11.1|Search Brokers|1|25/11|Connet search brokers with database and updated the backend with active listings|medium|medium|Aman|
-|13| House Map|1|25/11|When users press the map button, they will be able to see houses on an interactive map with pins|medium|medium|Naika|
+|13| House Map|3|25/11|When users press the map button, they will be able to see houses on an interactive map with pins|medium|medium|Naika|
 |13.1| API research |1|25/11|research different api's that can be used for our website|medium|medium|Naika|
 |13.2| API integration Frontend |1|25/11|Add the map API to our front end|medium|medium|Naika|
 |13.2| API integration backend |1|25/11|Add houses at their locations as pins on the map integrated|medium|medium|Naika|
